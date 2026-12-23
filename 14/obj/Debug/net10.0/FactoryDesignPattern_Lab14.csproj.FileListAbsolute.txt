@@ -1,0 +1,15 @@
+C:\Users\i711th 16 512\source\repos\FactoryDesignPattern_Lab14\FactoryDesignPattern_Lab14\bin\Debug\net10.0\FactoryDesignPattern_Lab14.exe
+C:\Users\i711th 16 512\source\repos\FactoryDesignPattern_Lab14\FactoryDesignPattern_Lab14\bin\Debug\net10.0\FactoryDesignPattern_Lab14.deps.json
+C:\Users\i711th 16 512\source\repos\FactoryDesignPattern_Lab14\FactoryDesignPattern_Lab14\bin\Debug\net10.0\FactoryDesignPattern_Lab14.runtimeconfig.json
+C:\Users\i711th 16 512\source\repos\FactoryDesignPattern_Lab14\FactoryDesignPattern_Lab14\bin\Debug\net10.0\FactoryDesignPattern_Lab14.dll
+C:\Users\i711th 16 512\source\repos\FactoryDesignPattern_Lab14\FactoryDesignPattern_Lab14\bin\Debug\net10.0\FactoryDesignPattern_Lab14.pdb
+C:\Users\i711th 16 512\source\repos\FactoryDesignPattern_Lab14\FactoryDesignPattern_Lab14\obj\Debug\net10.0\FactoryDesignPattern_Lab14.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\i711th 16 512\source\repos\FactoryDesignPattern_Lab14\FactoryDesignPattern_Lab14\obj\Debug\net10.0\FactoryDesignPattern_Lab14.AssemblyInfoInputs.cache
+C:\Users\i711th 16 512\source\repos\FactoryDesignPattern_Lab14\FactoryDesignPattern_Lab14\obj\Debug\net10.0\FactoryDesignPattern_Lab14.AssemblyInfo.cs
+C:\Users\i711th 16 512\source\repos\FactoryDesignPattern_Lab14\FactoryDesignPattern_Lab14\obj\Debug\net10.0\FactoryDesignPattern_Lab14.csproj.CoreCompileInputs.cache
+C:\Users\i711th 16 512\source\repos\FactoryDesignPattern_Lab14\FactoryDesignPattern_Lab14\obj\Debug\net10.0\FactoryDesignPattern_Lab14.dll
+C:\Users\i711th 16 512\source\repos\FactoryDesignPattern_Lab14\FactoryDesignPattern_Lab14\obj\Debug\net10.0\refint\FactoryDesignPattern_Lab14.dll
+C:\Users\i711th 16 512\source\repos\FactoryDesignPattern_Lab14\FactoryDesignPattern_Lab14\obj\Debug\net10.0\FactoryDesignPattern_Lab14.pdb
+C:\Users\i711th 16 512\source\repos\FactoryDesignPattern_Lab14\FactoryDesignPattern_Lab14\obj\Debug\net10.0\FactoryDesignPattern_Lab14.genruntimeconfig.cache
+C:\Users\i711th 16 512\source\repos\FactoryDesignPattern_Lab14\FactoryDesignPattern_Lab14\obj\Debug\net10.0\ref\FactoryDesignPattern_Lab14.dll
+C:\Users\i711th 16 512\source\repos\FactoryDesignPattern_Lab14\FactoryDesignPattern_Lab14\obj\Debug\net10.0\FactoryD.F2C9E13C.Up2Date
